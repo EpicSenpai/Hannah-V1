@@ -1,56 +1,64 @@
-🌸 Hannah AI
+Hannah AI
 
-<p align="center">
-  <b>A little AI chaos for Telegram ✨</b>
-  <br>
-  Natural conversations • Adaptive personalities • Groq AI
-</p><p align="center">
-  ![Python](https://img.shields.io/badge/Python-3.11%2B-blue?logo=python)
-  ![AI](https://img.shields.io/badge/Powered%20by-Groq-orange)
-  ![Platform](https://img.shields.io/badge/Platform-Telegram-26A5E4?logo=telegram)
-  ![Status](https://img.shields.io/badge/Status-Active-success)
-</p>---
+An expressive AI companion for Telegram.
 
-💗 About
+Natural conversations. Adaptive personalities. Powered by Groq.
 
-Hannah is a cute, playful and expressive AI chatbot for Telegram.
+""Python" (https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)" (https://python.org)
+""Telegram" (https://img.shields.io/badge/Platform-Telegram-26A5E4?logo=telegram&logoColor=white)" (https://telegram.org)
+""Groq" (https://img.shields.io/badge/AI-Groq-F55036)" (https://groq.com)
+""License" (https://img.shields.io/badge/Project-Fan%20Made-lightgrey)" (#disclaimer)
 
-Powered by Groq AI, she brings natural conversations, adaptive personalities and a fun chatting experience. She supports Hinglish and English, understands conversational context and adjusts her tone according to the conversation.
+---
 
-Hannah is an unofficial fan-made AI character inspired by broad public creator themes. She is not the real Hannah Owo and is not affiliated with her.
+Overview
 
-✨ Features
+Hannah AI is a customizable Telegram chatbot designed for natural, expressive conversations.
+
+Powered by Groq, it supports conversational context, multiple personality styles and Hinglish/English language matching.
+
+The goal is simple: create a chatbot that feels engaging, responds naturally and adapts to the conversation.
+
+Features
 
 Feature| Description
-💬 Natural Chat| Short, expressive and human-like conversational replies.
-🧠 Adaptive Personality| Changes conversational tone based on context.
-🎭 Multiple Personalities| Different styles to customize your experience.
-🌐 Language Matching| Supports Hinglish and English.
-⚡ Groq AI| Fast AI-powered responses.
-💭 Conversation Context| Uses recent conversation history.
-🎮 Interactive Experience| Engaging Telegram conversations.
-⚙️ Customizable| Modify personality prompts and settings.
+Natural conversations| Short, context-aware replies
+Adaptive personality| Changes tone based on conversation
+Multiple modes| Different conversational styles
+Language matching| Hinglish and English support
+Conversation history| Maintains recent chat context
+Groq integration| AI-powered response generation
+Telegram integration| Works through Telegram chats
+Customizable prompts| Personalize the AI behaviour
 
-🎀 Personality Modes
+Personality Modes
 
-Mode| Personality
-🌸 Cute| Sweet and cheerful
-😈 Rude| Playfully blunt
-🔥 Savage| Bold and witty
-🥺 Shy| Quiet and reserved
-🤪 Chaotic| Random and energetic
-😎 Chill| Relaxed and casual
-🎮 Gamer| Gaming-focused
-💗 Supportive| Helpful and encouraging
-😏 Playful| Friendly teasing
-😂 Funny| Humorous and entertaining
-💅 Baddie| Confident and sassy
-❄️ Cold| Calm and reserved
-🧠 Adaptive| Changes style with context
+Mode| Style
+Adaptive| Context-aware personality
+Cute| Cheerful and sweet
+Chill| Relaxed and casual
+Funny| Humorous and entertaining
+Savage| Bold and witty
+Shy| Quiet and reserved
+Supportive| Helpful and encouraging
+Gamer| Gaming conversations
+Playful| Friendly teasing
+Chaotic| Energetic and random
+Rude| Playfully blunt
+Baddie| Confident and sassy
+Cold| Calm and reserved
 
-Default mode: Adaptive.
+Default personality: Adaptive
 
-🚀 Quick Start
+Tech Stack
+
+- Python
+- Telegram Bot API
+- Groq API
+- Docker
+- Render deployment support
+
+Installation
 
 1. Clone the repository
 
@@ -61,59 +69,66 @@ cd YOUR_REPOSITORY_NAME
 
 pip install -r requirements.txt
 
-3. Configure environment variables
+3. Configure environment
 
-Copy the example environment file:
+Create your environment file:
 
 cp .env.example .env
 
-Add your credentials to ".env" using the exact variable names provided in ".env.example".
+Add the required credentials using the variable names from ".env.example".
 
-4. Run Hannah
+4. Start the bot
 
-Use the Python entry point configured in the project.
+Run the project's configured Python entry point.
 
-🔑 Required API Keys
+Environment Variables
 
-Service| Purpose
-Telegram BotFather| Telegram bot token
-Groq Console| AI API key
+Variable| Description
+TELEGRAM_BOT_TOKEN| Telegram bot token
+GROQ_API_KEY| Groq API key
 
-Never share your API keys or upload your ".env" file to GitHub.
+Keep your ".env" file private. Never publish API keys on GitHub.
 
-🛠️ Tech Stack
+Deployment
 
-- Python
-- Telegram Bot API
-- Groq API
-- AI personality prompts
-- Docker deployment support
+Hannah AI supports deployment using the project's configured deployment files.
 
-☁️ Deployment
+For Render deployment:
 
-Hannah can be deployed on supported hosting platforms such as Render, provided the required environment variables and startup configuration are set correctly.
+1. Connect your GitHub repository.
+2. Configure the required environment variables.
+3. Use the deployment configuration provided in the repository.
+4. Deploy the service and inspect its logs.
 
-🔒 Privacy & Safety
+Project Structure
 
-- Keep API credentials private.
-- Never commit ".env" to GitHub.
-- Protect private conversation data.
-- Use the bot responsibly.
+Hannah-AI/
+├── bot/
+├── docs/
+├── .env.example
+├── requirements.txt
+├── Dockerfile
+├── render.yaml
+└── README.md
 
-📜 Disclaimer
+See the repository for the complete source structure.
 
-Hannah AI is an independent fan-made project. It is not an official product and is not affiliated with or endorsed by Hannah Owo.
+Disclaimer
 
-💖 Credits
+Hannah AI is an unofficial, fan-made AI project inspired by broad public creator themes.
 
-Special thanks to the original developer of Mikasa Bot for creating the base project and architecture used in this project.
+It is not the real Hannah Owo, is not affiliated with her and does not represent her personal views or private life.
 
-Hannah AI was customized and redesigned using that original foundation.
+Credits
 
-Additional credit to the developers of Python, Telegram and Groq.
+The project uses the original Mikasa Bot project as its architectural foundation.
+
+Special thanks to its original developer, Ayush, for the base project.
+
+Hannah AI has been independently customized with its own identity, personality system and user-facing experience.
 
 ---
 
 <p align="center">
-  <b>Made with 💗 and powered by AI.</b>
+  <sub>Hannah AI · Built with Python and Groq</sub>
 </p>
