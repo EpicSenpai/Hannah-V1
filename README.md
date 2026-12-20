@@ -144,6 +144,10 @@ hannah-bot/
 
 The included `render.yaml` defines a Docker background worker and a persistent disk mounted at `/app/data`. Set `TELEGRAM_BOT_TOKEN` and `GROQ_API_KEY` in the Render environment. Review the service plan and disk pricing in your Render dashboard before deploying.
 
+## 🌷 Credits
+
+This project uses the original [シMikasa](https://t.me/Ig_MikasaAi) Bot as its architectural foundation. The codebase has been independently customized with a new identity, personality system and user-facing experience.
+
 ## 🤝 Contributing
 
 Bug reports and thoughtful improvements are welcome. Please never include real API keys, Telegram tokens, or private conversation data in issues or pull requests.
