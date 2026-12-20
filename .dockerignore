@@ -1,0 +1,13 @@
+.git
+.env
+.env.*
+**/__pycache__
+**/*.pyc
+.ruff_cache
+.pytest_cache
+data
+bot/*.json
+bot/emoji
+*.session
+*.session.txt
+*.tmp
